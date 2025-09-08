@@ -1,4 +1,39 @@
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/MicrosoftDocs/mslearn-advanced-copilot)
+## 🚀 Quickstart: How to Run This Project
+
+To get started with this Python web application and Travel Weather API, follow these steps:
+
+1. **Clone the repository**
+    ```bash
+    git clone https://github.com/MicrosoftDocs/mslearn-advanced-copilot.git
+    cd mslearn-advanced-copilot
+    ```
+
+2. **Open in GitHub Codespaces (Recommended)**
+    - Click the **"Open in GitHub Codespaces"** badge below, or use [this link](https://codespaces.new/MicrosoftDocs/mslearn-advanced-copilot) to launch a ready-to-code environment in your browser.
+
+    [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/MicrosoftDocs/mslearn-advanced-copilot)
+
+3. **Install dependencies**
+    ```bash
+    pip install -r requirements.txt
+    ```
+
+4. **Run the application**
+    ```bash
+    uvicorn main:app --reload
+    ```
+
+5. **Access the API documentation**
+    - Open your browser and navigate to [http://localhost:8000/docs](http://localhost:8000/docs) to explore and test the API endpoints using the interactive Swagger UI.
+
+6. **Run tests**
+    ```bash
+    pytest
+    ```
+
+> **Note:** If you are using Codespaces, most dependencies and environment setup are handled automatically.
+
+You're now ready to develop, test, and extend the Travel Weather API![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/MicrosoftDocs/mslearn-advanced-copilot)
 
 # Apply advanced GitHub Copilot techniques
 Discover new ways to leverage advanced GitHub Copilot techniques within a Python repository to implement an interactive HTML form and an Application Programming Interface (API) endpoint. 

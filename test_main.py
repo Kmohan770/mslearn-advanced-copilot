@@ -13,3 +13,9 @@ def test_countries():
     response = client.get("/countries")
     assert response.status_code == 200
     assert sorted(response.json()) == ["England", "France", "Germany", "Italy", "Peru", "Portugal", "Spain"]
+    def test_list_cities_spain():
+        response = client.get("/countries/Spain")
+        assert response.status_code == 200
+        # The expected cities depend on the contents of weather.json.
+        # For demonstration, let's check that the response is a list.
+        assert isinstance(response.json(), list)

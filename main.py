@@ -16,7 +16,14 @@ app.mount("/.well-known", StaticFiles(directory=wellknown_path), name="static")
 # load historical json data and serialize it:
 with open(historical_data, "r") as f:
     data = json.load(f)
-
+    
+@app.get('/countries/{country}')
+def list_cities(country: str):
+    """
+    Returns a list of cities for the specified country/region.
+    """
+    return list(data.get(country, {}).keys())
+    
 @app.get('/')
 def root():
     """
